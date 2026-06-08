@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Database files — NEVER commit user data
+*.db
+*.db-shm
+*.db-wal
+*.db.backup
+
+# Settings — contains API secrets
+settings.json
+settings.*.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+
+# Legacy data files
+time-os-data.json
+time-os-data.json.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Electron builder cache
+.cache/
