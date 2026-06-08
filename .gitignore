@@ -41,3 +41,7 @@ desktop.ini
 
 # Electron builder cache
 .cache/
+
+# Backup files
+*-backup.*
+*.backup
