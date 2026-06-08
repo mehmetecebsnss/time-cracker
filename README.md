@@ -73,3 +73,10 @@ Your data is stored locally and never sent anywhere without your explicit config
 ## License
 
 MIT
+<img width="1488" height="893" alt="Screenshot 2026-06-08 133056" src="https://github.com/user-attachments/assets/ed4dcf9a-2577-4de2-a4bb-eec6d1af5761" />
+<img width="1479" height="882" alt="Screenshot 2026-06-08 133039" src="https://github.com/user-attachments/assets/d2601c58-aae0-4cd4-a14d-c3aec7a147fa" />
+<img width="1511" height="897" alt="Screenshot 2026-06-08 133017" src="https://github.com/user-attachments/assets/d019eaa8-946c-4304-b8fa-d322224bb06b" />
+<img width="1491" height="907" alt="Screenshot 2026-06-08 132937" src="https://github.com/user-attachments/assets/a496a210-8996-47bc-a0a8-a3afde7263c4" />
+<img width="1498" height="904" alt="Screenshot 2026-06-08 133030" src="https://github.com/user-attachments/assets/e2b41161-e92d-4e7f-ad04-f6b95004619c" />
+<img width="1492" height="889" alt="Screenshot 2026-06-08 132913" src="https://github.com/user-attachments/assets/b1fd8e36-395d-422b-8634-a9190c23df96" />
+<img width="1506" height="909" alt="Screenshot 2026-06-08 133009" src="https://github.com/user-attachments/assets/a87fa787-533e-48f8-95be-511f52c4d815" />
